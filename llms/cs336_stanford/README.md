@@ -7,5 +7,6 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [1. Course Introduction](01_course_introduction.md)
 - [2. Resource Accounting](02_resource_accounting.md)
 - [3. Architectures and Hyperparameters](03_architectures_and_hyperparameters.md)
+- [4. Advanced Architectures](04_advanced_architectures.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
