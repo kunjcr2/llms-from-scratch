@@ -9,5 +9,6 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [3. Architectures and Hyperparameters](03_architectures_and_hyperparameters.md)
 - [4. Advanced Architectures](04_advanced_architectures.md)
 - [5. Introduction to Systems](05_introduction_to_systems.md)
+- [6. GPU Architecture and Triton Kernels](06_gpu_architecture_and_triton.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
