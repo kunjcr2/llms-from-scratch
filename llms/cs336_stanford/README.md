@@ -12,6 +12,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [6. GPU Architecture and Triton Kernels](06_gpu_architecture_and_triton.md)
 - [7. Overview of Parallelism](07_parallelism.md)
 - [8. Parallelism](08_parallelism.md)
+- [9. Scaling Laws](09_scaling_laws.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
