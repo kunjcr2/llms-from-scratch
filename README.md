@@ -128,7 +128,7 @@ The [computer_vision](computer_vision/) section contains:
 
 1. Review [vision-language model notes](computer_vision/notes/vision_language_models.md).
 2. Study CLIP, LLaVA, Flamingo, SAM, and video Transformers in [computer vision](computer_vision/notes/).
-3. Follow the ordered [world-model lecture series](llms/world_models/), from basic simulators through V-JEPA.
+3. Follow the 15-lecture [world-model series](llms/world_models/), from basic simulators through LeWorldModel, video planning, and DreamZero.
 
 ## Notebook Index
 
