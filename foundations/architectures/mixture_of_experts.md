@@ -1,5 +1,7 @@
 # Mixture of Experts (MoE) Architectures
 
+Related: [MoE and looped Transformers workshop](../../llms/mixture_of_depths/moe_and_looped_transformers_workshop.md), covering history, routing, expert parameter counts, and cross-loop attention.
+
 ## Overview
 Mixture of Experts (MoE) architectures are a key technique powering many advanced AI models. They enable dramatic scaling of model parameters without slowing down training or inference speed by routing each token to only a sparse set of expert networks.
 
