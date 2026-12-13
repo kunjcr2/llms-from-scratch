@@ -14,6 +14,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [8. Parallelism](08_parallelism.md)
 - [9. Scaling Laws](09_scaling_laws.md)
 - [10. Inference](10_inference.md)
+- [11. Scaling in Practice](11_scaling_in_practice.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
