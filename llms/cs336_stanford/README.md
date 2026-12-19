@@ -16,6 +16,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [10. Inference](10_inference.md)
 - [11. Scaling in Practice](11_scaling_in_practice.md)
 - [12. Evaluation](12_evaluation.md)
+- [13. Data for Language Model Pretraining](13_data.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
