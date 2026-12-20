@@ -18,6 +18,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [12. Evaluation](12_evaluation.md)
 - [13. Data for Language Model Pretraining](13_data.md)
 - [14. Data Processing, Deduplication, and Mixing](14_data_processing.md)
+- [15. Post-Training: SFT and RLHF](15_post_training.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
