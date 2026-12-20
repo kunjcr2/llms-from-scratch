@@ -17,6 +17,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [11. Scaling in Practice](11_scaling_in_practice.md)
 - [12. Evaluation](12_evaluation.md)
 - [13. Data for Language Model Pretraining](13_data.md)
+- [14. Data Processing, Deduplication, and Mixing](14_data_processing.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
