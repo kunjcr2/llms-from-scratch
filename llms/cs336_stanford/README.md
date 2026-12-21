@@ -20,6 +20,7 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [14. Data Processing, Deduplication, and Mixing](14_data_processing.md)
 - [15. Post-Training: SFT and RLHF](15_post_training.md)
 - [16. Post-Training: RL with Verifiable Rewards](16_rlvr.md)
+- [17. Multimodality](17_multimodality.md)
 
 Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
 
