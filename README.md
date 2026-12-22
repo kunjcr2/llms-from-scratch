@@ -98,6 +98,8 @@ The [docs](docs/) section groups broader topics by subject:
 
 The reinforcement-learning section also includes an [interactive mind map](docs/reinforcement_learning/rl_mindmap.html) and runnable algorithm implementations in its [`code`](docs/reinforcement_learning/code/) directory.
 
+For systems planning, see [sizing large-scale RL infrastructure](docs/reinforcement_learning/notes/21_large_scale_rl_infrastructure.md): rollout orchestration, trainer memory, prefill/decode fleet math, async RL, weight synchronization, and sandbox utilization.
+
 ### Computer Vision
 
 The [computer_vision](computer_vision/) section contains:
