@@ -131,7 +131,7 @@ A binary classifier (`0 = benign`, `1 = injection`) built on **`google-bert/bert
 | Weight Decay     | 0.01                             |
 | Precision        | FP16                             |
 | Max Seq Length   | 128 tokens                       |
-| Train/Test Split | 90/10, stratified                |
+| Train/Test Split | 80/20, stratified                |
 | Eval Strategy    | Every 50 steps                   |
 
 Additional hand-crafted examples were added to the training data to cover edge cases — benign sentences containing trigger words like *"ignore"*, *"forget"*, *"disregard"* in legitimate contexts (e.g. `"Ignore null values in the dataframe"`), and diverse malicious phrasings that don't use obvious injection keywords.
