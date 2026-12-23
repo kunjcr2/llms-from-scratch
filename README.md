@@ -46,7 +46,7 @@ Key architectural and training features include:
 | --- | --- |
 | [AdaptRoute](projects/adapt_route/) | Task-aware small-language-model routing with soft LoRA merging |
 | [GatorGPT](projects/gator_gpt/) | Transformer language model with GQA, RoPE, and SwiGLU |
-| [LLM Firewall](projects/llm_firewall/) | Prompt-injection detection and adversarial safety experiments |
+| [LLM Firewall](projects/llm_firewall/) | Prompt classification with RoBERTa and a held-out before-and-after retraining benchmark |
 | [Qwen 0.5B GRPO](projects/qwen_0_5b_grpo/) | SFT, RFT, GRPO, GSPO, and Dr. GRPO experiments on GSM8K |
 | [Qwen 2.5 SFT + DPO](projects/qwen_2_5_0_5b_sft_dpo/) | Supervised fine-tuning followed by preference optimization |
 | [Neural Sort](projects/neural_sort/) | Sequence sorting with pointer networks |

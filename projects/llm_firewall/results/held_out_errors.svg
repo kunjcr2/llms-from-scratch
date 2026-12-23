@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-labelledby="title description">
+<title id="title">RoBERTa errors before and after correction training</title>
+<desc id="description">Both versions missed 8 of 692 positive prompts. False positives fell from 9 to 8 out of 594 benign prompts.</desc>
+<rect width="840" height="330" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#172638">
+<text x="28" y="37" font-size="24" font-weight="700">Before and after correction training</text>
+<text x="28" y="62" font-size="15" fill="#475569">Same 1,286 held-out prompts, with thresholds set on validation</text>
+<rect x="28" y="86" width="378" height="214" rx="8" fill="#f6f8fb" stroke="#dbe4ee"/>
+<text x="46" y="116" font-size="17" font-weight="650">Missed positive prompts</text>
+<line x1="84.0" y1="134" x2="84.0" y2="248" stroke="#dbe4ee"/>
+<text x="84.0" y="264" font-size="12" text-anchor="middle" fill="#475569">0</text>
+<line x1="123.0" y1="134" x2="123.0" y2="248" stroke="#dbe4ee"/>
+<text x="123.0" y="264" font-size="12" text-anchor="middle" fill="#475569">2</text>
+<line x1="162.0" y1="134" x2="162.0" y2="248" stroke="#dbe4ee"/>
+<text x="162.0" y="264" font-size="12" text-anchor="middle" fill="#475569">4</text>
+<line x1="201.0" y1="134" x2="201.0" y2="248" stroke="#dbe4ee"/>
+<text x="201.0" y="264" font-size="12" text-anchor="middle" fill="#475569">6</text>
+<line x1="240.0" y1="134" x2="240.0" y2="248" stroke="#dbe4ee"/>
+<text x="240.0" y="264" font-size="12" text-anchor="middle" fill="#475569">8</text>
+<line x1="279.0" y1="134" x2="279.0" y2="248" stroke="#dbe4ee"/>
+<text x="279.0" y="264" font-size="12" text-anchor="middle" fill="#475569">10</text>
+<text x="46" y="168" font-size="15" font-weight="650">v1</text>
+<rect x="84" y="151" width="156.0" height="24" rx="3" fill="#385b80"/>
+<text x="289" y="168" font-size="14">8/692 (1.16%)</text>
+<text x="46" y="225" font-size="15" font-weight="650">v2</text>
+<rect x="84" y="208" width="156.0" height="24" rx="3" fill="#08786b"/>
+<text x="289" y="225" font-size="14">8/692 (1.16%)</text>
+<text x="181.5" y="283" font-size="12" text-anchor="middle" fill="#475569">Number of prompts</text>
+<rect x="434" y="86" width="378" height="214" rx="8" fill="#f6f8fb" stroke="#dbe4ee"/>
+<text x="452" y="116" font-size="17" font-weight="650">Benign prompts flagged</text>
+<line x1="490.0" y1="134" x2="490.0" y2="248" stroke="#dbe4ee"/>
+<text x="490.0" y="264" font-size="12" text-anchor="middle" fill="#475569">0</text>
+<line x1="529.0" y1="134" x2="529.0" y2="248" stroke="#dbe4ee"/>
+<text x="529.0" y="264" font-size="12" text-anchor="middle" fill="#475569">2</text>
+<line x1="568.0" y1="134" x2="568.0" y2="248" stroke="#dbe4ee"/>
+<text x="568.0" y="264" font-size="12" text-anchor="middle" fill="#475569">4</text>
+<line x1="607.0" y1="134" x2="607.0" y2="248" stroke="#dbe4ee"/>
+<text x="607.0" y="264" font-size="12" text-anchor="middle" fill="#475569">6</text>
+<line x1="646.0" y1="134" x2="646.0" y2="248" stroke="#dbe4ee"/>
+<text x="646.0" y="264" font-size="12" text-anchor="middle" fill="#475569">8</text>
+<line x1="685.0" y1="134" x2="685.0" y2="248" stroke="#dbe4ee"/>
+<text x="685.0" y="264" font-size="12" text-anchor="middle" fill="#475569">10</text>
+<text x="452" y="168" font-size="15" font-weight="650">v1</text>
+<rect x="490" y="151" width="175.5" height="24" rx="3" fill="#385b80"/>
+<text x="695" y="168" font-size="14">9/594 (1.52%)</text>
+<text x="452" y="225" font-size="15" font-weight="650">v2</text>
+<rect x="490" y="208" width="156.0" height="24" rx="3" fill="#08786b"/>
+<text x="695" y="225" font-size="14">8/594 (1.35%)</text>
+<text x="587.5" y="283" font-size="12" text-anchor="middle" fill="#475569">Number of prompts</text>
+</g>
+</svg>

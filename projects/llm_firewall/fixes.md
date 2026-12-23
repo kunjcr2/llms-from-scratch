@@ -19,6 +19,10 @@ The RoBERTa v1 run reserves 10% of the outer training partition for correction. 
 - The dataset contains 14,759 input rows. The benchmark removed 1,891 repeated rows and 9 rows in 4 conflicting-label groups.
 - The resulting split has 10,287 training, 1,286 validation, and 1,286 test prompts. Normalized prompt IDs are disjoint.
 - The word baseline achieved **79.91% recall**, **1.01% actual false-positive rate**, **0.9868 average precision**, and **88.72% accuracy** on the test split.
-- The CPU checks cover deterministic splitting, tied threshold scores, and basic metric correctness. RoBERTa metrics, latency, and A100 memory use require the Colab run.
+- The CPU checks cover deterministic splitting, tied threshold scores, and basic metric correctness. The CPU checks were run locally.
 
 The benchmark measures performance on a held-out partition of a mixed-source dataset. Similar paraphrases can still span partitions, and the dataset combines harmful requests with prompt injections. A run measures text classification on that corpus. The old notebooks and their outputs are retained as historical experiments.
+
+## Recorded Colab result
+
+The [comparison report](results/retraining_comparison.json) records a correction run with 7 missed positive prompts and 14 benign prompts. Both checkpoints missed 8 of 692 test positives. False positives fell from 9 to 8 out of 594 benign prompts. The [README](README.md) shows these results alongside the CPU baseline. The comparison report contains classification metrics. The notebook saves latency and memory in separate files.
