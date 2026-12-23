@@ -1,6 +1,6 @@
 # LLM Firewall for Agentic Tool-Calling
 
-> **Note:** Run `Evaluation.ipynb` for testing purposes.
+> **Current benchmark:** Run [colab_firewall_benchmark.ipynb](./colab_firewall_benchmark.ipynb) on a Colab A100. See [fixes.md](./fixes.md) for the changes and verified CPU result. The rest of this README describes the original experiment and its reported results.
 
 > A fine-tuned classifier that intercepts prompt injection attacks before they hijack your AI agent's tools.
 
