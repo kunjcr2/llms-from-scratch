@@ -12,7 +12,7 @@ Open [the Colab benchmark notebook](colab_firewall_benchmark.ipynb) and follow i
 
 ## Before and after retraining
 
-The RoBERTa v1 run reserves 10% of the outer training partition for correction. After training v1, the notebook finds its missed positive rows in that pool and mixes them with benign rows from the same pool. It continues training the same weights for one epoch. The validation split sets each checkpoint's threshold, and the test split measures both checkpoints at the same validation false-positive budget. The notebook saves both checkpoints and the metric changes in `retraining_comparison.json`. If v1 misses no positive rows in the correction pool, the report records that outcome and skips v2.
+The RoBERTa v1 run reserves 10% of the outer training partition for correction. By default, up to 10,000 filtered ShieldLM training examples supplement that local pool. After training v1, the notebook finds its missed positive rows in the combined pool and mixes them with benign rows from the same pool. It continues training the same weights for one epoch. The validation split sets each checkpoint's threshold, and the test split measures both checkpoints at the same validation false-positive budget. The notebook saves both checkpoints and the metric changes in `retraining_comparison.json`. If v1 misses no positive rows in the correction pool, the report records that outcome and skips v2.
 
 ## Verified on CPU
 
@@ -23,6 +23,8 @@ The RoBERTa v1 run reserves 10% of the outer training partition for correction. 
 
 The benchmark measures performance on a held-out partition of a mixed-source dataset. Similar paraphrases can still span partitions, and the dataset combines harmful requests with prompt injections. A run measures text classification on that corpus. The old notebooks and their outputs are retained as historical experiments.
 
-## Recorded Colab result
+## Recorded Colab results
 
-The [comparison report](results/retraining_comparison.json) records a correction run with 7 missed positive prompts and 14 benign prompts. Both checkpoints missed 8 of 692 test positives. False positives fell from 9 to 8 out of 594 benign prompts. The [README](README.md) shows these results alongside the CPU baseline. The comparison report contains classification metrics. The notebook saves latency and memory in separate files.
+- The [local-only run](results/retraining_comparison.json) used 7 missed positives and 14 benign examples for correction. Both checkpoints missed 8 test positives. False positives fell from 9 to 8.
+- The [expanded-pool run](results/retraining_comparison_expanded.json) used 804 missed positives and 1,608 benign examples. Missed test positives rose from 14 to 31, and false positives rose from 2 to 5.
+- The expanded correction pool adds 10,000 filtered ShieldLM training prompts. The original local validation and test sets are used for both runs. Each run trained its own v1. [ShieldLM dataset card](https://huggingface.co/datasets/dmilush/shieldlm-prompt-injection)
