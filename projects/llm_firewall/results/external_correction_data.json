@@ -1,0 +1,19 @@
+{
+  "filter_counts": {
+    "input_rows": 37913,
+    "excluded_by_filter": 8094,
+    "rows_overlapping_local": 103,
+    "duplicate_rows": 0
+  },
+  "eligible_by_label": {
+    "0": 20262,
+    "1": 9454
+  },
+  "selected_by_label": {
+    "0": 5000,
+    "1": 5000
+  },
+  "dataset": "dmilush/shieldlm-prompt-injection",
+  "revision": "dd660ae7670a793e886dbf3f7cdb5f597df180c8",
+  "split": "train"
+}
