@@ -2,6 +2,8 @@
 
 GatorGPT is a lightweight transformer-based language model trained on the TinyStories dataset. It incorporates several modern architectural choices for efficient training and inference.
 
+Browse the [PyTorch source](src/), [training entry point](src/train.py), and [architecture diagram](gator_gpt.html).
+
 ## Model Architecture
 
 - **Base Architecture**: Transformer decoder-only

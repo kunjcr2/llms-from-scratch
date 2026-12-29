@@ -128,3 +128,47 @@ The design principle can extend to temporal prediction. A future JEPA-style worl
 5. Masked pixel reconstruction can produce credible images but may prioritize visual details over semantic organization.
 6. Linear and k-NN probes of frozen embeddings test different downstream properties; k-NN is especially informative about local semantic clustering.
 7. I-JEPA provides a self-supervised visual-representation foundation that can later be adapted to temporally predictive world models.
+
+## Video Notes — I-JEPA
+
+Timestamps follow the supplied video transcript. Each heading marks the start of a chapter.
+
+### 0:01 — The game behind every language model
+
+- **0:01** — Next-token prediction is self-supervised. The text already contains the target, so no one has to label it. Images and videos also supply their own targets when we hide part of an image or withhold later frames.
+- **0:42** — Predicting what happens when a robot pushes a cup motivates learning from observations. The question for this video is what a model should predict from the information it can see.
+
+### 1:52 — The embedding space
+
+- **1:52** — An encoder maps an input to a vector. Treat the vector as a point and inspect its neighbors to see which similarities the encoder has learned.
+- **2:25** — Two dog photos can differ substantially in pixels yet sit near each other in embedding space. In the larger visualization, zebras cluster near other zebras, and related categories such as trains and buses occupy nearby regions. A few labeled examples can help identify the rest of a well-formed cluster.
+- **3:29** — The video previews temporal prediction with a ball disappearing behind a screen. It also previews planning, where an action-conditioned model predicts the outcomes of candidate actions and ranks them by how closely they match a goal.
+
+### 4:48 — First try: predict the hidden pixels
+
+- **4:48** — Split the image into patches, feed the visible patches to a Vision Transformer, and train a decoder to reconstruct the missing pixels. The reconstruction provides the training signal. The encoder supplies the reusable features, and averaging patch features gives a single image vector.
+- **6:12** — Visible context can tell the model to expect grass without revealing the position of any blade. A single prediction trained with squared pixel error tends toward the conditional mean of plausible patches, which explains the smooth green fill. A language model can put probability on several plausible next tokens at once.
+- **7:03** — Moving a zebra's stripes by a few pixels can incur a larger pixel error than predicting flat gray. The loss can punish a structurally plausible guess for getting the exact alignment wrong.
+- **8:02** — A learned feature space can assign similar embeddings to plausible variants of a patch. This motivates comparing predicted and target features.
+
+### 8:35 — Second try: make two edited copies agree
+
+- **8:35** — Create two views of one photo with crops, flips, or color changes. Encode both views and train their embeddings to agree. The edits chosen for training shape which differences the representation learns to ignore.
+- **9:39** — In the banana example, color augmentation makes ripeness harder to read from the embedding. Without it, the toy model organizes images so strongly by color that a yellow umbrella can become a banana photo's neighbor.
+- **10:33** — Visible and hidden regions naturally provide a pair from the same observation. Masking still sets the difficulty and information available to the model, while avoiding a requirement that two hand-edited views have identical embeddings.
+
+### 10:56 — Third try: predict the embedding of the hidden part
+
+- **11:18** — A dog's tail and head belong to the same photo but describe different content. The predictor uses visible context to infer the hidden region's features.
+- **11:59** — The context encoder processes the visible patch tokens. The predictor takes those features and the hidden patch positions, then outputs one predicted feature vector per target patch.
+- **12:27** — The target encoder processes the full image. Select its output features at the hidden positions and compare them with the predicted features. The loss updates the context encoder and predictor. The target encoder's update is covered in the next chapter.
+- **12:59** — The learned targets can emphasize what the visible context makes predictable, such as a dog's head given its paws and tail. In the zebra example at **13:32**, shifted stripes land near the real stripes in feature space, while flat gray lands farther away.
+- **14:03** — Scattered masks can leave enough neighbors to interpolate missing features. Large target blocks reduce that shortcut and create a stronger incentive to use broader image context.
+- **14:41** — **JEPA** stands for **Joint Embedding Predictive Architecture**. Context and target representations are comparable in a shared feature space, and a predictor maps from one to an estimate of the other. **I-JEPA** is the image version introduced in 2023.
+
+### 15:13 — Representation collapse
+
+- **15:13** — If the encoder returns the same vector for every image and patch, the predictor can always output that vector. The loss is near zero and the features carry little information.
+- **15:39** — One approach adds a loss term that encourages the embeddings to stay spread out. The video presents this as a general alternative.
+- **15:57** — I-JEPA uses a separate target encoder with **stop-gradient**. Within a training step, the target features are fixed while the context encoder and predictor receive gradients. After the step, the target weights move partway toward the updated context weights by **exponential moving average (EMA)**. This gives the predictor slowly evolving targets.
+- **16:53** — The video closes by moving from a spatial question to a temporal one. Instead of hiding a region of a still image, withhold a future observation and predict its representation. See the companion [V-JEPA video notes](09_v_jepa.md#video-notes--v-jepa).

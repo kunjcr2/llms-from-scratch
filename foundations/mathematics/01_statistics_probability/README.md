@@ -6,6 +6,8 @@ Statistics is not about memorizing formulas. It's about **reasoning under uncert
 
 ---
 
+[Companion notebook](statistics_probability.ipynb)
+
 ## Table of Contents
 
 1. [Populations & Sampling](#1-populations--sampling)

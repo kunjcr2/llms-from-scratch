@@ -6,6 +6,8 @@ Linear algebra is the language of data. Data comes in tables, images, sequences 
 
 ---
 
+[Companion notebook](linear_algebra.ipynb) · [Linear algebra for LoRA](linear_algebra_for_lora.md)
+
 ## Table of Contents
 
 1. [Scalars, Vectors, Matrices, Tensors](#1-scalars-vectors-matrices-tensors)

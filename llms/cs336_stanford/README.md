@@ -1,6 +1,6 @@
 ﻿# Stanford CS336: Language Modeling from Scratch
 
-Structured notes from Stanford's CS336 course, based on lecture transcripts. This course belongs alongside the repository's LLM architecture and implementation material.
+Structured notes from Stanford's CS336 course, based on lecture transcripts. Lectures 1–17 cover model architecture and resource accounting, GPU systems and parallelism, scaling and evaluation, and post-training.
 
 ## Notes
 
@@ -22,6 +22,6 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Thi
 - [16. Post-Training: RL with Verifiable Rewards](16_rlvr.md)
 - [17. Multimodality](17_multimodality.md)
 
-Future transcript notes will follow the concise guidance in [AGENTS.md](AGENTS.md).
+For a companion implementation path, see the [GPT notebooks](../gpt/README.md).
 
 

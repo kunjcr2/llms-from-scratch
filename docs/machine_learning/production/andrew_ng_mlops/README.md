@@ -10,6 +10,8 @@ Each lesson heading links to its video. The notes follow the course syllabus and
 | [Week 2 · Modeling and error analysis](02_modeling_and_error_analysis.md) | 09–24 | Establish a baseline, diagnose model errors, and choose data or model changes based on evidence |
 | [Week 3 · Data definition and scoping](03_data_definition_and_scoping.md) | 25–40 | Design labels and splits, track data lineage, and estimate whether a project is feasible and worthwhile |
 
+For hands-on engineering material on logging, Docker, Flask, and CI/CD, see the [companion production ML notes](../).
+
 ## How the pieces fit
 
 Use scoping to connect a prediction to a decision and a measurable outcome. Define the data and label policy around that decision. Build a baseline and audit errors by slice before investing in improvements. Roll out the model gradually, monitor the system, and feed what you learn back into the data and modeling work.

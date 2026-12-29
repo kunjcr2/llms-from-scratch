@@ -6,6 +6,8 @@ Calculus is fundamentally about one thing: **how does a function change when its
 
 ---
 
+[Companion notebook](calculus.ipynb)
+
 ## Table of Contents
 
 1. [Functions, Limits & Continuity](#1-functions-limits--continuity)

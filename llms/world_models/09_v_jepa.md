@@ -217,3 +217,64 @@ The lecture's freeze-frame experiment captures the distinction well. A useful wo
 8. The learned features capture temporal coherence better than temporal direction in the short clips tested.
 9. In future-ranking experiments, V-JEPA prefers the true continuation, while pixel prediction can incorrectly prefer a frozen frame.
 10. Latent video prediction provides a representation foundation for future world models that need to plan over plausible temporal states.
+
+## Video Notes — V-JEPA
+
+Timestamps follow the supplied video transcript. The companion notes cover [I-JEPA](07_i_jepa.md#video-notes--i-jepa) and [V-JEPA 2 action conditioning](12_v_jepa_2_action_conditioned.md).
+
+### 0:01 — Introduction to V-JEPA
+
+- **0:01** — A robot arm picks up and moves a cup using V-JEPA 2. The video reports about 62 hours of robot footage for the action-conditioned training stage, after pretraining on a much larger collection of unlabeled videos.
+- **1:07** — Two ideas carry over from I-JEPA. Predict in embedding space and build context–target pairs from the same observation.
+
+### 1:52 — From Images to Video Paths
+
+- **1:52** — Encode each frame of a train arriving at a station, then average that frame's patch embeddings. Plotting the resulting points in time order produces a path through embedding space.
+- **3:19** — A frame encoded in isolation captures appearance. The surrounding frames give a video encoder evidence about motion. The same half-open door can be halfway through opening or halfway through closing (**3:59**), and those states suggest different next positions.
+
+### 5:19 — Building the Video Encoder
+
+- **5:19** — The visible and hidden parts of a single clip supply a self-supervised pair. Adding time turns a grid of spatial patches into a spatiotemporal grid of tokens, called **tubelets**.
+- **7:15** — Transformer attention lets tokens incorporate information from earlier and later visible frames. Pooling spatial tokens at each time step gives a path for visualization, with each point informed by the rest of the visible clip.
+
+### 8:27 — Training the Encoder
+
+- **8:27** — Immediate next-frame prediction can reward copying the last frame. Predicting farther ahead reduces that shortcut, but a single point prediction can average across several plausible continuations.
+- **9:41** — A block masked in just one frame can often be recovered from its neighbor. Masking the same spatial region throughout the clip creates a **tube mask**, which blocks direct copying at that location.
+- **10:42** — A rolling ball enters the masked part of a table and later exits. Predicting the hidden features at each time requires tracking where it entered, its direction and speed, and its continued presence during occlusion. In this pretraining example, visible evidence on both sides of the mask can inform the prediction.
+
+### 12:24 — The Training Collaborative
+
+- **12:24** — The context encoder processes the visible tubelets. The predictor receives their features plus each masked token's spatial and temporal position, and estimates the feature at that position.
+- **13:15** — The target encoder processes the full clip. Compare its features at the masked positions with the predictions, then backpropagate through the predictor and context encoder.
+- **13:37** — Pooling the masked-region features at each time step visualizes the predicted and target paths. The loss gives the encoder an incentive to preserve motion cues that help the predictor recover the missing features.
+- **14:58** — In the disappearing-ball example, the predicted continuation retains the ball behind the screen. When the screen lifts and the ball is absent, the observed features diverge from the prediction.
+
+### 16:11 — Preventing Model Collapse
+
+- **16:25** — Constant embeddings make every target easy to predict and destroy distinctions between clips. A small loss alone cannot establish that the encoder learned useful features.
+- **16:58** — V-JEPA stops gradients through the target encoder and updates its weights by exponential moving average (EMA) of the context encoder. In the video's **17:24** analogy, a partner who changes their vocabulary slowly still gives different answers for different pictures, so switching to one constant answer makes the predictions worse while the target lags behind.
+
+### 19:21 — Applying V-JEPA to Robotics
+
+- **19:59** — The same scene can evolve differently depending on the robot's action. Lifting a gripped cup moves it upward, while opening the gripper can leave it on the table.
+- **20:36** — Record camera observations alongside actions such as hand motion and gripper commands. Freeze the pretrained video encoder and train a new action-conditioned predictor on the paired robot data.
+- **21:24** — The predictor takes the observed context and the next action and predicts the next observation's embedding. The frozen encoder supplies the target from the recorded observation.
+
+### 21:47 — Training a World Model
+
+- **21:47** — Tube masking serves representation learning during pretraining. With the encoder frozen, the action-conditioned stage learns the small changes that follow a particular command. Supplying the action narrows the possible futures.
+- **23:06** — Predict the effects of lifting, pushing, or releasing in latent space. Feed a predicted state and another action back into the predictor to roll out a longer sequence. The robot data teaches the effect of commands on top of visual features learned during pretraining.
+
+### 24:03 — Controlling the Robot
+
+- **24:03** — Encode the current camera observation and a goal image, such as the cup held by the robot. Score candidate actions by the distance from their predicted outcomes to the goal embedding.
+- **24:46** — Execute the selected action, observe the actual result, then plan again from that observation. Replanning lets the controller respond when the cup shifts or a prediction is wrong.
+- **25:23** — A greedy step can miss a better plan. Try short action sequences, then sample more sequences near the best candidates. Searching farther ahead increases computation.
+- **26:32** — The video also describes an extension that maps a text instruction and the current observation to a goal embedding. The planner can use that embedding in place of one computed from a goal image.
+
+### 27:18 — Capabilities and Future
+
+- **27:18** — Rollout errors accumulate because each prediction feeds into the next. Fresh camera observations give the planner a measured state for the next round.
+- **27:34** — A feature the encoder drops, such as a small crack in the cup, is unavailable to the planner even if it matters to the task.
+- **27:54** — The video discusses reusing the encoder for action recognition, video question answering, and motion forecasting. A different robot can reuse the encoder and learn a predictor from data paired with its own action commands (**28:16**).

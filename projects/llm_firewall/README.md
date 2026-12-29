@@ -6,6 +6,8 @@ This project fine-tunes RoBERTa-large to flag prompt injections and harmful requ
 
 [RESULTS.md](RESULTS.md) tracks the CPU baseline and the one-round, iterative, replay, and GRPO experiments. Direct GRPO trailed supervised v1 by 17.92 percentage points of recall at the same measured false-positive rate.
 
+The [saved benchmark outputs](results/) include comparison JSON files, loss traces, and charts.
+
 ## Dataset and experiment
 
 1. The local corpus starts with **14,759 labeled prompts**. Unicode, case, and whitespace normalization identified 1,891 repeated rows and 9 rows in conflicting-label groups. The resulting split has **10,287 training, 1,286 validation, and 1,286 test prompts**. RoBERTa v1 trains on 9,258 training rows and reserves 1,029 for correction. The CPU naive Bayes baseline uses the full training split.

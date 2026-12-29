@@ -17,6 +17,8 @@ This note answers those questions in one ladder of concepts.
 
 ---
 
+For prerequisite material, review the [linear algebra notes](../02_linear_algebra/README.md) and [calculus notes](../03_calculus/README.md).
+
 ## The Ladder
 
 Each step depends on the one before it:

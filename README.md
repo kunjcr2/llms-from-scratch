@@ -16,11 +16,11 @@ llms-from-scratch/
 ├── docs/              # Topic-focused notes, guides, and implementations
 ├── llms/              # LLM architectures and from-scratch learning material
 ├── computer_vision/   # Vision notes, implementations, notebooks, and diagrams
+├── audio_encoders/   # Audio fundamentals and command classification
 ├── projects/          # End-to-end models, fine-tuning, and research experiments
+├── social/           # Experiment write-ups and figures
 └── resources/         # Curated papers and further reading
 ```
-
-All regular files and folders use descriptive `snake_case` names. Conventional ecosystem filenames such as `README.md`, `Dockerfile`, and `.gitignore` retain their standard names.
 
 ## Featured Work
 
@@ -68,17 +68,14 @@ The [foundations](foundations/) section contains the material needed before movi
 
 The [llms](llms/) section focuses on model internals and from-scratch implementations.
 
-| Course / Area | Coverage |
-| --- | --- |
-| [Stanford CS336: Language Modeling from Scratch](llms/cs336_stanford/) | Lecture transcripts and structured notes on building, training, and evaluating language models |
-
 | Area | Coverage |
 | --- | --- |
+| [Stanford CS336](llms/cs336_stanford/) | Lecture notes on architecture, systems, scaling, data, evaluation, post-training, and multimodality |
 | [GPT](llms/gpt/) | Tokenization, attention, architecture, pretraining, post-training, and fine-tuning |
 | [DeepSeek](llms/deepseek/) | MLA, MoE, RoPE, KV cache, MTP, sparse attention, and hyper-connections |
 | [Mamba](llms/mamba/) | State-space models, selective SSMs, and Mamba implementations |
 | [Mixture of Depths](llms/mixture_of_depths/) | Dynamic compute allocation, recurrent depth, and looped Transformers |
-| [World Models](llms/world_models/) | Simulators, RSSMs, Iris, I-JEPA, energy-based models, and V-JEPA |
+| [World Models](llms/world_models/README.md) | Fifteen lectures on simulators, JEPA, latent dynamics, and planning |
 
 Additional focused references cover [Nemotron 3 Ultra](llms/nemotron_3_ultra.md), [Gated DeltaNet](llms/gated_delta_net.md), [Kimi Delta Attention](llms/kimi_gated_delta_net.md), [Jev architecture](llms/jev_architecture.md), sparse attention, and Qwen architectures.
 
@@ -91,6 +88,8 @@ The [docs](docs/) section groups broader topics by subject:
 | [Machine learning](docs/machine_learning/) | Backpropagation, attention, autoencoders, model merging, quantization, prompting, security, and production ML |
 | [Reinforcement learning](docs/reinforcement_learning/) | A complete sequence from fundamentals through PPO, reward modeling, DPO, and GRPO |
 | [Reasoning models](docs/reasoning_models/) | Reasoning LLMs, inference-time compute, and verification |
+| [Build a Reasoning Model From Scratch](docs/reasoning_models_sr/) | Nine lectures on verifiers, inference scaling, GRPO, and distillation |
+| [Machine Learning in Production](docs/machine_learning/production/andrew_ng_mlops/) | Andrew Ng course notes on deployment, error analysis, data, and scoping |
 | [RAG](docs/rag/) | Data ingestion, chunking, embeddings, retrieval, and vector storage |
 | [Optimization](docs/optimization/) | SGD, momentum, RMSProp, Adam, vLLM inference, multiprocessing, and multithreading |
 | [Evaluation](docs/evaluation/) | BLEU, classification metrics, and regression metrics |
@@ -108,6 +107,8 @@ The [computer_vision](computer_vision/) section contains:
 - Python implementations in [`computer_vision/code`](computer_vision/code/)
 - Interactive architecture flowcharts in [`computer_vision/flowcharts`](computer_vision/flowcharts/)
 - A video-classification notebook using R3D-18 and UCF101
+
+The [audio encoder notebooks](audio_encoders/) cover waveform fundamentals and spoken command classification.
 
 ## Suggested Learning Paths
 
@@ -131,6 +132,7 @@ The [computer_vision](computer_vision/) section contains:
 1. Review [vision-language model notes](computer_vision/notes/vision_language_models.md).
 2. Study CLIP, LLaVA, Flamingo, SAM, and video Transformers in [computer vision](computer_vision/notes/).
 3. Follow the 15-lecture [world-model series](llms/world_models/), from basic simulators through LeWorldModel, video planning, and DreamZero.
+4. Follow the timestamped [I-JEPA](llms/world_models/07_i_jepa.md#video-notes--i-jepa) and [V-JEPA](llms/world_models/09_v_jepa.md#video-notes--v-jepa) video companions.
 
 ## Notebook Index
 

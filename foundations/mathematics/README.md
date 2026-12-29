@@ -44,7 +44,7 @@ You can go through each section independently, but this order builds the best fo
 
 ## 📦 What's Inside Each Section
 
-Each section contains:
+Each section has a written guide. The first three also have a companion notebook.
 
 - **`README.md`** — Full theoretical coverage with:
   - Intuitive explanations in plain English
@@ -52,7 +52,7 @@ Each section contains:
   - Visual intuitions and analogies
   - Explicit ML/DL connections for every concept
 
-- **`.ipynb` notebook** — Hands-on code with:
+- **Companion `.ipynb` notebook** — Hands-on code with:
   - From-scratch implementations in `numpy`
   - Visualizations with `matplotlib`
   - Real ML examples with `sklearn`, `torch`

@@ -1,6 +1,6 @@
 # Llama-3.2-3B Fine-tuned on OpenHermes
 
-🚀 **Instruction-tuned Llama-3.2-3B** using LoRA adapters on the [OpenHermes dataset](https://huggingface.co/datasets/teknium/OpenHermes). Deployed with **vLLM** for optimized inference.
+🚀 **Instruction-tuned Llama-3.2-3B** using LoRA adapters on the [OpenHermes 2.5 dataset](https://huggingface.co/datasets/teknium/OpenHermes-2.5). Deployed with **vLLM** for optimized inference.
 
 ## 📌 Model Details
 
@@ -18,7 +18,7 @@
 
 ## 🛠 Deployment
 
-This model is packaged into a reproducible Docker image with **vLLM** for high-performance inference.
+The [Dockerfile](Dockerfile) starts a vLLM server on port 8000. The request below uses the model ID configured in that file.
 
 - **Docker Hub**: [`kunjcr2/llama-3.2-3b-openhermes`](https://hub.docker.com/r/kunjcr2/llama-3.2-3b-vllm)
 - **Run locally:**
@@ -34,7 +34,7 @@ docker run -p 8000:8000 kunjcr2/llama-3.2-3b-openhermes
 curl http://localhost:8000/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "kunjcr2/llama-3.2-3b-openhermes",
+    "model": "kunjcr2/llama3-3b-lora-openhermes",
     "messages": [{"role": "user", "content": "Hello!"}]
   }'
 ```

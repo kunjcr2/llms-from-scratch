@@ -2,6 +2,11 @@
 
 This folder is a small, practical introduction to audio encoders and audio classification. The accompanying notebook trains a model to recognize ten spoken commands from the public Google Speech Commands dataset.
 
+## Notebooks
+
+1. [Audio fundamentals](Audio_Fundamentals_From_Waveforms_to_Transformers.ipynb) introduces waveforms and the representations used by audio models.
+2. [Train a spoken command classifier](train_simple_audio_classifier.ipynb) follows the waveform-to-label pipeline described below.
+
 ## What an audio encoder does
 
 Audio is a sequence of numbers. At a 16,000 Hz sample rate, one second of mono audio is 16,000 amplitude values. A raw waveform is useful for playback, but it is not yet a compact description that a classifier can use easily.

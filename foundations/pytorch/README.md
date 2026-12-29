@@ -1,6 +1,6 @@
 # PyTorch Mastery: A Senior Engineer's Reference
 
-This folder is a comprehensive, production-oriented reference for PyTorch. It is designed for Machine Learning, Deep Learning, NLP, and Computer Vision engineers who need to quickly recall syntax, best practices, and implementation patterns. This is not a tutorial; it is a scannable knowledge base where every notebook is immediately runnable and reflects industry-standard practices as of PyTorch 2.x.
+This folder is a comprehensive, production-oriented reference for PyTorch. It is designed for Machine Learning, Deep Learning, NLP, and Computer Vision engineers who need to quickly recall syntax, best practices, and implementation patterns. Use the index to find a notebook for the API or implementation pattern you need. The prerequisites below describe the reference environment.
 
 ## Master Index
 
@@ -13,12 +13,13 @@ This folder is a comprehensive, production-oriented reference for PyTorch. It is
 | [04 Optimizers & Loss](01_core_pytorch/04_optimizers_loss.ipynb) | SGD, AdamW, CrossEntropy, Custom | Configuring training objectives |
 | [05 Data Loading](01_core_pytorch/05_data_loading.ipynb) | Dataset, DataLoader, Samplers | Handling I/O bottlenecks |
 | [06 GPU & Performance](01_core_pytorch/06_gpu_cuda_performance.ipynb) | CUDA, Mixed Precision, `torch.compile` | Scaling and speed optimization |
+| [07 Tensor Operations](01_core_pytorch/07_tensor_operations.ipynb) | Tensor operations and shape manipulation | Working through common tensor transformations |
 | **02 Deep Learning** | | |
 | [01 Training Loop](02_deep_learning/01_training_loop.ipynb) | Boilerplate, checkpoints, validation | Implementing standard training workflows |
 | [02 CNNs](02_deep_learning/02_cnns.ipynb) | Conv2d, Pooling, BatchNorm, Residuals | Image and spatial data processing |
 | [03 RNNs & LSTMs](02_deep_learning/03_rnns_lstms.ipynb) | Sequential modeling, hidden states | Time-series and legacy NLP |
 | [04 Regularization](02_deep_learning/04_regularization_tricks.ipynb) | Dropout, Weight Decay, Augmentation | Combating overfitting |
-| [PROJECT Image Classifier](02_deep_learning/PROJECT_image_classifier.ipynb) | Custom CNN on CIFAR-10 | End-to-end vision baseline |
+| [PROJECT Image Classifier](02_deep_learning/project_image_classifier.ipynb) | Custom CNN on CIFAR-10 | End-to-end vision baseline |
 | **03 Computer Vision** | | |
 | [01 Transforms](03_computer_vision/01_torchvision_transforms.ipynb) | Augmentation, v2 transforms | Preprocessing image data |
 | [02 Finetuning](03_computer_vision/02_pretrained_model_fine_tuning.ipynb) | Transfer learning, head replacement | Adapting SOTA models to new tasks |
@@ -36,12 +37,12 @@ This folder is a comprehensive, production-oriented reference for PyTorch. It is
 | **05 Classical ML** | | |
 | [01 Sklearn Essentials](05_ml_classical/01_sklearn_essentials.ipynb) | Pipelines, preprocessing, metrics | Classical ML basics for DL engineers |
 | [02 Tabular PyTorch](05_ml_classical/02_pytorch_for_tabular.ipynb) | Entity embeddings, MLP for tables | DL approach to structured data |
-| [PROJECT Tabular Classifier](05_ml_classical/PROJECT_tabular_classifier.ipynb) | Titanic/Adult PyTorch vs XGBoost | Comparing NN vs GBDT performance |
+| [PROJECT Tabular Classifier](05_ml_classical/project_tabular_classifier.ipynb) | Titanic/Adult PyTorch vs XGBoost | Comparing NN vs GBDT performance |
 
 ## How to Navigate This Reference
 
 1.  **Search First**: Every notebook follows a strict header structure. Use `Ctrl+F` for keywords like `✅ Use when` or `❌ Don't use when`.
-2.  **Runnable Code**: Every code block is self-contained. You can copy-paste any cell into your production environment; imports and device setup are consistent throughout.
+2.  **Runnable Code**: Run notebook cells in order so imports, datasets, and model state are available.
 3.  **Complexity Scaling**: Small utilities have 1-liners; complex APIs have parameter tables and pitfall sections.
 
 ## Prerequisites

@@ -32,6 +32,8 @@ Both are packaged in one repo:
 
 ---
 
+See the [SFT and DPO notebook](qwen_2_5_dpo.ipynb) for training and the [Dockerfile](Dockerfile) for container configuration.
+
 ## Model Details
 
 * **Developed by:** Independent contributor

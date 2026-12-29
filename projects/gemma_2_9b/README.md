@@ -21,6 +21,8 @@ The base model could write vague, hand-wavy math. After fine-tuning it writes st
 
 ---
 
+The repository includes the [fine-tuning script](gemma_math_fine_tune.py) and [fine-tuning and evaluation notebook](gemma_9b_fine_tuning_evaluation.ipynb).
+
 ## Model Details
 
 - **Developed by:** Kunj Shah ([@kunjcr2](https://huggingface.co/kunjcr2))

@@ -1,6 +1,6 @@
 # AdaptRoute — Task-Aware SLM Router with Soft LoRA Merging
 
-> Code at this [repo](https://github.com/kunjcr2/AdaptRoute).
+> The implementation lives in the [AdaptRoute repository](https://github.com/kunjcr2/AdaptRoute). Run the setup commands below from that checkout.
 > Deployed at [website](https://adaptroute.vercel.app/)
 
 > A learned gating network that dynamically blends LoRA expert adapters at inference time — sparse MoE-style routing without the end-to-end training cost. Built for edge devices where small models must punch above their weight.

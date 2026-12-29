@@ -1,6 +1,6 @@
 # Build a Reasoning Model From Scratch — Lecture Notes
 
-Concise, implementation-oriented notes for Sebastian Raschka's eight-video series. The notes follow the lectures' order and preserve the instructor's progression: establish a base model, build a verifier, improve inference, train with reinforcement learning, diagnose and stabilize GRPO, and distill a reasoning model.
+Concise, implementation-oriented notes for Sebastian Raschka's nine-lecture series. The notes follow the lectures' order and preserve the instructor's progression: establish a base model, build a verifier, improve inference, train with reinforcement learning, diagnose and stabilize GRPO, distill a reasoning model, and control inference-time reasoning effort.
 
 ## Course map
 

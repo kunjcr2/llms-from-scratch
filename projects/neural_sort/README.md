@@ -17,15 +17,14 @@ A Pointer Network solves this by repurposing the attention mechanism. Instead of
 - `train.py`: Training script with curriculum learning
 - `evaluate.py`: Evaluation and exact match metrics script
 - `config.py`: Single source of truth for all hyperparams
-- `notebook.ipynb`: Self-contained end-to-end Jupyter Notebook
+- [`neural_sort.ipynb`](neural_sort.ipynb) runs the model end to end in Jupyter.
 
 ## Running the Code
 
-Install dependencies:
-`pip install torch torch-vision numpy`
+Run these commands from `projects/neural_sort`. Evaluation loads the checkpoint produced by training.
 
-Train the model:
-`python train.py`
-
-Evaluate the model:
-`python evaluate.py`
+```bash
+python -m pip install torch
+python train.py
+python evaluate.py
+```
