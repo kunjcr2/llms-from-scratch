@@ -92,7 +92,7 @@ The [docs](docs/) section groups broader topics by subject:
 | [Machine Learning in Production](docs/machine_learning/production/andrew_ng_mlops/) | Andrew Ng course notes on deployment, error analysis, data, and scoping |
 | [RAG](docs/rag/) | Data ingestion, chunking, embeddings, retrieval, and vector storage |
 | [Optimization](docs/optimization/) | SGD, momentum, RMSProp, Adam, vLLM inference, multiprocessing, and multithreading |
-| [GPU programming with Triton](docs/optimization/triton/01_gpu_programming_foundations.md) | Timestamped lecture notes on GPU execution, memory traffic, the roofline model, and FlashAttention |
+| GPU programming with Triton | [GPU execution, memory, and FlashAttention](docs/optimization/triton/01_gpu_programming_foundations.md) and [vector addition, benchmarking, and fusion](docs/optimization/triton/02_vector_add.md) |
 | [Evaluation](docs/evaluation/) | BLEU, classification metrics, and regression metrics |
 | [System design](docs/system_design_annotated_notes.md) | Annotated system-design notes |
 
