@@ -62,3 +62,9 @@ python docs/optimization/triton/02_vector_add.py
 ```
 
 The script checks outputs against eager PyTorch before timing four paths: eager add, Triton add, eager add + ReLU, and fused Triton add + ReLU. [Official Triton vector-add tutorial](https://triton-lang.org/main/getting-started/tutorials/01-vector-add.html)
+
+The [standalone ReLU example](02_relu.py) isolates the activation from the fused kernel. It checks negative, zero, positive, and NaN inputs against PyTorch and exercises empty, full, and partial tiles.
+
+```bash
+python docs/optimization/triton/02_relu.py
+```
