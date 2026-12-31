@@ -50,3 +50,17 @@ Architecture implementations across the repository, with paths relative to the r
 | 44 | Standalone policy MLP | [docs/reinforcement_learning/code/reinforce.py](docs/reinforcement_learning/code/reinforce.py#L19) | A feed-forward policy maps observations to action probabilities for REINFORCE. |
 | 45 | State–action value MLP | [docs/reinforcement_learning/code/value_function_approximation.py](docs/reinforcement_learning/code/value_function_approximation.py#L47) | A feed-forward network approximates the value of a state–action pair. |
 | 46 | SVD-based recommender | [projects/svd/recommendation.ipynb](projects/svd/recommendation.ipynb), [projects/svd/svd.py](projects/svd/svd.py) | A low-rank decomposition of the user–item matrix estimates scores for recommendations. |
+
+## Toy attention modules
+
+Each module accepts projected queries, keys, and values shaped `(batch, heads, time, channels)` and returns one output per token. Queries and keys share a channel width. Outputs use the value width.
+
+| # | Module | Implementation path | Description |
+| --- | --- | --- | --- |
+| 47 | Heavily Compressed Attention (HCA) | [llms/toy_attention/hca.py](llms/toy_attention/hca.py) | Attend to recent keys and all older block summaries using causal attention. |
+| 48 | Compressed Sparse Attention (CSA) | [llms/toy_attention/csa.py](llms/toy_attention/csa.py) | Attend to recent keys and the top-k matching older block summaries using causal attention. |
+| 49 | Linear Attention | [llms/toy_attention/linear_attention.py](llms/toy_attention/linear_attention.py) | Accumulate key-value outer products in causal memory and read with each query. |
+| 50 | Delta Attention | [llms/toy_attention/delta_attention.py](llms/toy_attention/delta_attention.py) | Write the value prediction error into causal memory with a learned write rate. |
+| 51 | Gated Delta Attention | [llms/toy_attention/gated_delta_attention.py](llms/toy_attention/gated_delta_attention.py) | Decay causal memory with a scalar gate before applying the delta-rule update. |
+| 52 | Kimi Delta Attention (KDA) | [llms/toy_attention/kda.py](llms/toy_attention/kda.py) | Decay each key channel independently before applying a delta-rule memory update. |
+| 53 | Sparse Attention | [llms/toy_attention/sparse_attention.py](llms/toy_attention/sparse_attention.py) | Sliding-window causal attention scores only the most recent window of keys. |

@@ -66,6 +66,8 @@ The [foundations](foundations/) section contains the material needed before movi
 
 ### Large Language Models
 
+The [implementation index](llms_from_scratch.md) lists the repository’s architectures and their source files. The [toy attention modules](llms_from_scratch.md#toy-attention-modules) cover HCA, CSA, linear attention, delta attention, sparse attention, gated delta attention, and Kimi Delta Attention in standalone causal PyTorch examples.
+
 The [llms](llms/) section focuses on model internals and from-scratch implementations.
 
 | Area | Coverage |
