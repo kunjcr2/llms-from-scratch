@@ -64,6 +64,10 @@ The [foundations](foundations/) section contains the material needed before movi
 - [PyTorch reference](foundations/pytorch/): tensors, autograd, training loops, computer vision, NLP, Transformers, and classical ML
 - [Architecture fundamentals](foundations/architectures/): mixture of experts, sparse attention, and per-layer embeddings
 
+Additional focused references cover [Nemotron 3 Ultra](foundations/architectures/nemotron_3_ultra.md), [Gated DeltaNet](foundations/architectures/gated_delta_net.md), [Kimi Delta Attention](foundations/architectures/kimi_gated_delta_net.md), [Jev architecture](foundations/architectures/jev_architecture.md).
+
+[Mixture of Depths](foundations/architectures/mixture_of_depths/) covers dynamic compute allocation and recurrent depth.
+
 ### Large Language Models
 
 The [implementation index](llms_from_scratch.md) lists the repository’s architectures and their source files. The [toy attention modules](llms_from_scratch.md#toy-attention-modules) cover HCA, CSA, linear attention, delta attention, sparse attention, gated delta attention, and Kimi Delta Attention in standalone causal PyTorch examples.
@@ -72,14 +76,10 @@ The [llms](llms/) section focuses on model internals and from-scratch implementa
 
 | Area | Coverage |
 | --- | --- |
-| [Stanford CS336](llms/cs336_stanford/) | Lecture notes on architecture, systems, scaling, data, evaluation, post-training, and multimodality |
 | [GPT](llms/gpt/) | Tokenization, attention, architecture, pretraining, post-training, and fine-tuning |
 | [DeepSeek](llms/deepseek/) | MLA, MoE, RoPE, KV cache, MTP, sparse attention, and hyper-connections |
 | [Mamba](llms/mamba/) | State-space models, selective SSMs, and Mamba implementations |
-| [Mixture of Depths](llms/mixture_of_depths/) | Dynamic compute allocation, recurrent depth, and looped Transformers |
-| [World Models](llms/world_models/README.md) | Fifteen lectures on simulators, JEPA, latent dynamics, and planning |
 
-Additional focused references cover [Nemotron 3 Ultra](llms/nemotron_3_ultra.md), [Gated DeltaNet](llms/gated_delta_net.md), [Kimi Delta Attention](llms/kimi_gated_delta_net.md), [Jev architecture](llms/jev_architecture.md), sparse attention, and Qwen architectures.
 
 ### Machine Learning and AI Topics
 
@@ -88,6 +88,8 @@ The [docs](docs/) section groups broader topics by subject:
 | Topic | Material |
 | --- | --- |
 | [Machine learning](docs/machine_learning/) | Backpropagation, attention, autoencoders, model merging, quantization, prompting, security, and production ML |
+| [Stanford CS336](docs/machine_learning/cs336_stanford/) | Lecture notes on language model architecture, training, systems, and evaluation |
+| [World Models](docs/machine_learning/world_models/) | Fifteen lectures on learned simulators, latent dynamics, and planning |
 | [Reinforcement learning](docs/reinforcement_learning/) | A complete sequence from fundamentals through PPO, reward modeling, DPO, and GRPO |
 | [Reasoning models](docs/reasoning_models/) | Reasoning LLMs, inference-time compute, and verification |
 | [Build a Reasoning Model From Scratch](docs/reasoning_models_sr/) | Nine lectures on verifiers, inference scaling, GRPO, and distillation |
@@ -134,8 +136,8 @@ The [audio encoder notebooks](audio_encoders/) cover waveform fundamentals and s
 
 1. Review [vision-language model notes](computer_vision/notes/vision_language_models.md).
 2. Study CLIP, LLaVA, Flamingo, SAM, and video Transformers in [computer vision](computer_vision/notes/).
-3. Follow the 15-lecture [world-model series](llms/world_models/), from basic simulators through LeWorldModel, video planning, and DreamZero.
-4. Follow the timestamped [I-JEPA](llms/world_models/07_i_jepa.md#video-notes--i-jepa) and [V-JEPA](llms/world_models/09_v_jepa.md#video-notes--v-jepa) video companions.
+3. Follow the 15-lecture [world-model series](docs/machine_learning/world_models/), from basic simulators through LeWorldModel, video planning, and DreamZero.
+4. Follow the timestamped [I-JEPA](docs/machine_learning/world_models/07_i_jepa.md#video-notes--i-jepa) and [V-JEPA](docs/machine_learning/world_models/09_v_jepa.md#video-notes--v-jepa) video companions.
 
 ## Notebook Index
 

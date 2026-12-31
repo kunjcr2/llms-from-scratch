@@ -2,7 +2,7 @@
 
 Notes from the supplied workshop transcript, organized around two choices: which experts process a token, and how often shared layers process its representation. Model-specific figures refer to Inkling 2 Mini as discussed in the workshop.
 
-Related: [MoE fundamentals](../../foundations/architectures/mixture_of_experts.md), [DeepSeek MoE](../deepseek/notes/mixture_of_experts.md), and [recurrent depth](recurrent_depth_loop_transformers.md).
+Related: [MoE fundamentals](../mixture_of_experts.md), [DeepSeek MoE](../../../llms/deepseek/notes/mixture_of_experts.md), and [recurrent depth](recurrent_depth_loop_transformers.md).
 
 ## 1. Experts and a Gating Network
 

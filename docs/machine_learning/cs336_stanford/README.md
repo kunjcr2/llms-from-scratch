@@ -22,6 +22,6 @@ Structured notes from Stanford's CS336 course, based on lecture transcripts. Lec
 - [16. Post-Training: RL with Verifiable Rewards](16_rlvr.md)
 - [17. Multimodality](17_multimodality.md)
 
-For a companion implementation path, see the [GPT notebooks](../gpt/README.md).
+For a companion implementation path, see the [GPT notebooks](../../../llms/gpt/README.md).
 
 

@@ -73,7 +73,7 @@
 
 ## Related material
 
-- [Stanford CS336 — GPU Architecture and Triton Kernels](../../../llms/cs336_stanford/06_gpu_architecture_and_triton.md)
+- [Stanford CS336 — GPU Architecture and Triton Kernels](../../machine_learning/cs336_stanford/06_gpu_architecture_and_triton.md)
 - [PyTorch GPU and CUDA performance notebook](../../../foundations/pytorch/01_core_pytorch/06_gpu_cuda_performance.ipynb)
 - [FlashAttention notes](../../machine_learning/flash_attention.md)
 - **[1:07:22](https://www.youtube.com/watch?v=dEZP1qUNTOk&t=4042s)** — Continue with the [Lecture 2 notes and vector-add example](02_vector_add.md).

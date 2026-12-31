@@ -2,7 +2,7 @@
 
 Scaling experiments inform more than the allocation of compute between model size and data. They also guide learning rates, batch sizes, optimizers, and architectural choices. This lecture contrasts two ways to manage hyperparameters as models grow: **fit how the optimum changes with scale**, or **change the parameterization so that the optimum transfers more reliably**. Both approaches require validation: a convincing small-scale trend can still fail at larger scale.
 
-See also [Scaling Laws](09_scalaling_laws.md) for compute-optimal training and critical batch size, and [Muon](../../docs/optimization/08_muon_optimizer.md) for more optimizer detail.
+See also [Scaling Laws](09_scaling_laws.md) for compute-optimal training and critical batch size, and [Muon](../../optimization/08_muon_optimizer.md) for more optimizer detail.
 
 ## 1. MiniCPM: parameterization and reusable training runs
 
